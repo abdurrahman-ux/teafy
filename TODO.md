@@ -1,0 +1,6 @@
+- [x] Remove ImageManager import from CategoryController.php
+- [x] Remove image validation from store method
+- [x] Remove image upload logic from store method
+- [x] Remove image validation from update method
+- [x] Remove image upload logic from update method
+- [x] Remove image deletion logic from destroy method
